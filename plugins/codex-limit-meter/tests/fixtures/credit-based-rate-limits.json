@@ -1,0 +1,14 @@
+{
+  "rateLimits": {
+    "limitId": "codex",
+    "planType": "enterprise_cbp_usage_based",
+    "credits": {
+      "balance": "1250",
+      "hasCredits": true,
+      "unlimited": false
+    },
+    "primary": null,
+    "secondary": null,
+    "rateLimitReachedType": null
+  }
+}

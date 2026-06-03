@@ -1,0 +1,33 @@
+{
+  "name": "codex-usage",
+  "version": "0.1.0",
+  "description": "Estimate Codex token usage, credits, and API-dollar equivalent from local session logs.",
+  "author": {
+    "name": "Local developer"
+  },
+  "homepage": "https://openai.com/",
+  "repository": "https://openai.com/",
+  "license": "MIT",
+  "keywords": [
+    "codex",
+    "usage",
+    "tokens",
+    "cost"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Codex Usage",
+    "shortDescription": "Estimate token usage and cost for recent Codex turns.",
+    "longDescription": "Codex Usage reads local Codex session JSONL files and reports the latest token usage event with estimated Codex credits and API-dollar equivalent pricing.",
+    "developerName": "Local developer",
+    "category": "Productivity",
+    "capabilities": [
+      "Read"
+    ],
+    "defaultPrompt": [
+      "Show my last Codex usage cost.",
+      "Estimate this session's Codex credits."
+    ],
+    "brandColor": "#2563EB"
+  }
+}

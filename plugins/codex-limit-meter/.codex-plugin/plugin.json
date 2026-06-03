@@ -1,0 +1,35 @@
+{
+  "name": "codex-limit-meter",
+  "version": "0.1.0",
+  "description": "Show the live Codex weekly usage limit and reset time for the signed-in account.",
+  "author": {
+    "name": "Local developer"
+  },
+  "homepage": "https://developers.openai.com/codex/app-server",
+  "repository": "https://developers.openai.com/codex/plugins/build",
+  "license": "MIT",
+  "keywords": [
+    "codex",
+    "usage",
+    "limits",
+    "weekly",
+    "enterprise"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Codex Limit Meter",
+    "shortDescription": "Show live weekly Codex usage and reset time.",
+    "longDescription": "Codex Limit Meter reads Codex app-server rate limits for the signed-in ChatGPT account, selects the weekly Codex bucket, and renders a compact usage card with percent used and reset time.",
+    "developerName": "Local developer",
+    "category": "Productivity",
+    "capabilities": [
+      "Read"
+    ],
+    "defaultPrompt": [
+      "Show my Codex weekly usage limit.",
+      "Render my Codex weekly limit card.",
+      "How much of my weekly Codex limit is used?"
+    ],
+    "brandColor": "#D28356"
+  }
+}

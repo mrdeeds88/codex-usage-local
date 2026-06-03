@@ -1,0 +1,34 @@
+{
+  "rateLimits": {
+    "limitId": "codex",
+    "planType": "enterprise",
+    "primary": {
+      "usedPercent": 12,
+      "windowDurationMins": 300,
+      "resetsAt": 1800001000
+    },
+    "secondary": {
+      "usedPercent": 3,
+      "windowDurationMins": 10080,
+      "resetsAt": 1800331200
+    },
+    "rateLimitReachedType": null
+  },
+  "rateLimitsByLimitId": {
+    "codex": {
+      "limitId": "codex",
+      "planType": "enterprise",
+      "primary": {
+        "usedPercent": 12,
+        "windowDurationMins": 300,
+        "resetsAt": 1800001000
+      },
+      "secondary": {
+        "usedPercent": 3,
+        "windowDurationMins": 10080,
+        "resetsAt": 1800331200
+      },
+      "rateLimitReachedType": null
+    }
+  }
+}
